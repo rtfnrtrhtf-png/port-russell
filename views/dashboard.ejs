@@ -1,0 +1,20 @@
+<h1>Tableau de bord</h1>
+
+<p>Utilisateur : <%= user.email %></p>
+<p>Date : <%= date %></p>
+
+<nav>
+    <a href="/catways">Catways</a> |
+    <a href="/reservations">Réservations</a> |
+    <a href="/users">Utilisateurs</a> |
+    <a href="/docs">Documentation API</a> |
+    <a href="/logout">Déconnexion</a>
+</nav>
+
+<h2>Réservations en cours</h2>
+
+<ul>
+<% reservations.forEach(r => { %>
+    <li><%= r.catwayNumber %> – <%= r.clientName %> – <%= r.boatName %></li>
+<% }) %>
+</ul>
